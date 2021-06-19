@@ -4,7 +4,7 @@ The source language is composed of a subset of typed Python along with specifica
 
 It is based on https://docs.python.org/3/reference/grammar.html
 
-### Python subset
+## Python subset
 *dafny-of-python* implements support for functions, conditionals, lambda functions, while loops, ternary expressions, lists and tuples. Notably, language constructs such as classes, generator functions and comprehensions are supported by Dafny and can be included in the future.
 
 The use of Dafny imposes a few restrictions on constructs that are otherwise supported in Python. The following are hence not supported by dafny-of-python.
@@ -12,7 +12,7 @@ The use of Dafny imposes a few restrictions on constructs that are otherwise sup
 - continue statements
 - non-call expressions as statements • tuples with a single element
 
-### Typing Requirements
+## Typing Requirements
 *dafny-of-python* requires program to be well-typed as enforced by the Mypy typechecker. This includes complete type annotations to be specified for functions, in accordance with PEP 484. As Dafny is a statically typed language, this information is directly used in the translation and is crucial for emitting valid Dafny programs.
 
 This introduces the following differences from regular Python program:
@@ -20,7 +20,7 @@ This introduces the following differences from regular Python program:
 - Lists are homogenous, supporting elements of only a single type. This does not include tuples, which can be
 polymorphic.
 
-### Specifications
+## Specifications
 *dafny-of-python* introduces specification constructs for programs to be verified. For simplicity, these do not deviate from their equivalents in Dafny. Additionally, in order to enable the Python programs to remain executable without modification, the specification constructs are supported via single line comments which immediately precede the language constructs for which they are used. An excellent tutorial covering these specification constructs is provided at [MSR Dafny Tutorial](https://rise4fun.com/Dafny/tutorial).
 
 The following specification constructs are supported by *dafny-of-python*:
@@ -32,6 +32,6 @@ The following specification constructs are supported by *dafny-of-python*:
 |     modifies clause     |  function, while loop  |             memory locations allowed to modify            |
 |     decreases clause    |  function, while loop  |     expression which decreases, to ensure termination     |
 |        invariant        |       while loop       |    condition that holds at every iteration of the loop    |
-### Reserved Keywords
+## Reserved Keywords
 - `res`: used as the name for the result parameter of every method
 
