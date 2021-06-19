@@ -12,4 +12,4 @@ Having obtained the nearest Dafny segment, its corresponding Python segment is o
 ```
 Line: 2 Column: 4 Value: ==, Error, A postcondition might not hold on this return path.
 ```
-The error message is left unchanged from that given by Dafny. This does not pose an issue in practice as the verification error messages do not refer to specific constructs in the program.
+The error message is left unchanged from that given by Dafny. This is fine as the verification error messages do not refer to specific constructs in the program.
