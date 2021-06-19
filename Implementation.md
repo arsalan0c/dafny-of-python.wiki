@@ -1,3 +1,11 @@
+Main stages in going from program to verification result:
+```
+annotated program 
+-> type checking with Mypy -> parsing with OCamllex and Menhir
+-> operations on Python AST -> translation to Dafny AST -> printing of Dafny AST 
+-> running verifier -> reporting results
+```
+
 ## Lists
 Supporting lists has the following requirements:
 - Mutability
