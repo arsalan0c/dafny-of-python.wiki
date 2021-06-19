@@ -120,9 +120,7 @@ while 0 < i:
 
 This is a limitation imposed by Dafny which does not support *methods* in specifications. To mitigate this, functions which contain a single return statement or expression are translated to Dafny *function methods* instead, which can be used in specifications. This is done by pattern matching on the bodies of all functions in the program.
 
-Otherwise, functions are not supported in specifications. 
-
-Functions
+Otherwise, functions are not supported in specifications.
 
 ## Function Calls in Expressions
 ```Dafny
