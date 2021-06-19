@@ -11,7 +11,7 @@ Currently, lists are the only mutable data structure supported. Support for othe
 
 [Here is the complete list specification](https://github.com/arsalanc-v2/dafny-of-python/tree/master/src/libs/run/list.dfy)
 
-#### List Class
+### List Class
 The list class specifies a generic parameter for its elements and internally makes use of a sequence to store them. It supports all methods of Python’s list class except for `sort`. In the case of `sort`, since the elements are of a generic type, a general comparison function cannot be used. Where possible, preconditions are specified in order to restrict the possible uses. For instance, the `pop` method specifies that the length of the list should be greater than one so that a verification will be raised if it is not:
 ```Dafny
 method pop() returns (popped: T)
