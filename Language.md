@@ -10,3 +10,11 @@ This introduces the following differences from regular Python program:
 - Variables can only have single type throughout the program, unless they are redeclared
 - Lists are homogenous, supporting elements of only a single type. This does not include tuples, which can be
 polymorphic.
+
+### Grammar
+
+Based on https://docs.python.org/3/reference/grammar.html
+
+
+
+
