@@ -45,3 +45,47 @@ To extend primitive operation support for datastructures, type inference can be 
 Together with the translated user program, a set of functions specified in Dafny is also appended before the Dafny verifier is executed. These functions correspond to built-in functions in Python and enables them to be incorporated as part of the verification process. Currently, `map` and `filter` are supported. 
 
 [Here are the built-in specifications](https://github.com/arsalanc-v2/dafny-of-python/tree/master/src/libs/run/prelude.dfy)
+
+## Type Variables
+Python:
+```Python
+from typing import TypeVar
+T = TypeVar("T")
+# reads l
+# pre len(l) > 0
+# post res1 == l[0]
+def first(l: list[T]) -> T:
+  return l[0]
+```
+Dafny:
+```Dafny
+function method first<T>(l: list<T>): (res1: T)
+  reads l
+  requires (l.len() > 0)
+  ensures (res1 == l.atIndex(0)) 
+{
+  l.atIndex(0) 
+}
+```
+
+Assumptions:
+- type variables are only declared at the top level of the program
+- all functions make use of any declared type variables
+
+Type variables are supported via Dafny’s generic types. All top level assignment statements are checked for whether their assignment target is a call expression declaring a type variable, obtaining a list of type variables in the entire program. All Dafny functions are then parameterized with all the variables in the list.
+
+## Type Synonyms
+Python:
+```Python
+ConnectionOptions = dict[str, str]
+Address = tuple[int, int]
+Server = tuple[Address, Address]
+```
+Dafny:
+```Dafny
+type ConnectionOptions = map<string, string>
+type Address = (int, int)
+type Server = (Address, Address)
+```
+
+A type synonym declaration can be recognized by checking the right-hand-side of an as- signment. Their identifiers are stored in a set of strings. All assignments are then checked for whether their right-hand-side contains any such identifier. If so, the assignment is assumed to be a type synonym declaration and converted appropriately to Dafny.
