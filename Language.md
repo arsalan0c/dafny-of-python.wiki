@@ -40,5 +40,5 @@ The following specification constructs are supported by *dafny-of-python*:
 
 
 ### Reserved Keywords
-- `res`: used as the name for the result parameter of any method
+- `res`: used as the name for the result parameter of every method
 
