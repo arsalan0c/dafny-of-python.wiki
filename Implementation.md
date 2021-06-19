@@ -6,6 +6,20 @@ annotated program
 -> running verifier -> reporting results
 ```
 
+## Position Information
+During lexing, position information is stored for every operator, identifier and type. This information is then stored together with a token's value (if applicable) as a **segment**, as part of an AST node.
+
+```OCaml
+type pos = { pos_lnum : int ; pos_bol : int ; pos_cnum : int }
+type segment = pos * string option
+```
+- `pos_lnum` corresponds to the line number
+- `pos_bol` corresponds to the number of characters from the beginning of the lexer buffer to the beginning of the line
+- `pos_cnum` corresponds to the number of characters from the beginning of the lexer buffer to the current position. 
+
+The column number can be obtained by subtracting `pos_bol` from `pos_cnum`, when reporting an error to the user for example.
+
+
 ## Lists
 Supporting lists has the following requirements:
 - Mutability
@@ -104,7 +118,7 @@ def f(x: int) -> int: return x
 
 This is a limitation imposed by Dafny which does not support methods in specifications. To mitigate this, functions which adhere to the above requirement are translated to Dafny function methods instead, which can be used in specifications. This is done by pattern matching on the bodies of all functions in the program.
 
-## Function calls in expressions
+## Function Calls in Expressions
 An example in Dafny:
 ```Dafny
 method one() returns (res: int)
