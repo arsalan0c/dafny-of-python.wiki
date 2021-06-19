@@ -1,6 +1,6 @@
 The source language is composed of a subset of typed Python along with specification constructs based on the in the Dafny language.
 
-Here is the complete grammar currently supported: https://github.com/arsalanc-v2/dafny-of-python/blob/Grammar.pdf
+Here is the complete grammar currently supported: https://github.com/arsalanc-v2/dafny-of-python/tree/master/Grammar.pdf
 
 It is based on https://docs.python.org/3/reference/grammar.html
 
@@ -35,6 +35,17 @@ The following specification constructs are supported by *dafny-of-python*:
 
 
 ### Lists
+Supporting lists has the following requirements:
+- Mutability
+- Methods, such as append and sort
+- Primitive operations, such as `+` which is used to concatenate two lists
+
+While Dafny supports arrays which are mutable, their operations do not correspond to lists in Python. As such, lists are supported via the following:
+1. a list class specified in Dafny
+2. rewriting lists to make use of the specified list class
+Currently, lists are the only mutable data structure supported. Support for other data structures can be added in a similar manner. 
+
+[Here is the complete list specification](https://github.com/arsalanc-v2/dafny-of-python/tree/master/src/libs/run/list.dfy)
 
 ### Built-Ins
 
