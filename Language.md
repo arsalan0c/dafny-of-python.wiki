@@ -1,6 +1,6 @@
 The source language is composed of a subset of typed Python along with specification constructs based on the Dafny language.
 
-Here is the complete grammar currently supported: https://github.com/arsalanc-v2/dafny-of-python/tree/master/Grammar.pdf
+[Here is the complete grammar currently supported](https://github.com/arsalanc-v2/dafny-of-python/tree/master/Grammar.pdf)
 
 It is based on https://docs.python.org/3/reference/grammar.html
 
