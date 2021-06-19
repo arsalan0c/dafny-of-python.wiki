@@ -32,6 +32,7 @@ The following specification constructs are supported by *dafny-of-python*:
 |     modifies clause     |  function, while loop  |             memory locations allowed to modify            |
 |     decreases clause    |  function, while loop  |     expression which decreases, to ensure termination     |
 |        invariant        |       while loop       |    condition that holds at every iteration of the loop    |
+
 ## Reserved Keywords
 - `res`: used as the name for the result parameter of every method
 
