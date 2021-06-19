@@ -1,4 +1,4 @@
-The source language is composed of a subset of typed Python along with specification constructs based on the in the Dafny language.
+The source language is composed of a subset of typed Python along with specification constructs based on the Dafny language.
 
 Here is the complete grammar currently supported: https://github.com/arsalanc-v2/dafny-of-python/tree/master/Grammar.pdf
 
