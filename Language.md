@@ -70,7 +70,9 @@ In rewriting Python lists to correspond to the Dafny list class, the following o
 To extend primitive operation support for datastructures, type inference can be used to recognize recognize these operations involving datastructures and rewrite them accordingly. This remains to be implemented.
 
 ### Built-Ins
+Together with the translated user program, a set of functions specified in Dafny is also appended before the Dafny verifier is executed. These functions correspond to built-in functions in Python and enables them to be incorporated as part of the verification process. Currently, `map` and `filter` are supported. 
 
+[Here are the built-in specifications](https://github.com/arsalanc-v2/dafny-of-python/tree/master/src/libs/run/prelude.dfy)
 
 ### Reserved Keywords
 - `res`: used as the name for the result parameter of every method
