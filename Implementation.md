@@ -105,21 +105,22 @@ type Server = (Address, Address)
 A type synonym declaration can be recognized by checking the right-hand-side of an as- signment. Their identifiers are stored in a set of strings. All assignments are then checked for whether their right-hand-side contains any such identifier. If so, the assignment is assumed to be a type synonym declaration and converted appropriately to Dafny.
 
 
-## Function calls in specifications
-For example:
+## Function Calls in Specifications
 ```Python
 # post res == x
-def f(x: int) -> int: return x
-  i = 10
-  # invariant 0 <= i and i <= 10 # invariant i == f(i)
-  while 0 < I:
-    i=i-1
+def f(x: int) -> int: 
+  return x
+
+i = 10
+# invariant 0 <= i and i <= 10 
+# invariant i == f(i)
+while 0 < i:
+  i=i-1
 ```
 
 This is a limitation imposed by Dafny which does not support methods in specifications. To mitigate this, functions which adhere to the above requirement are translated to Dafny function methods instead, which can be used in specifications. This is done by pattern matching on the bodies of all functions in the program.
 
 ## Function Calls in Expressions
-An example in Dafny:
 ```Dafny
 method one() returns (res: int)
     ensures res == 1
