@@ -1,7 +1,7 @@
 ## Lists
 Supporting lists has the following requirements:
 - Mutability
-- Methods, such as `append` and
+- Methods, such as `append`
 - Primitive operations, such as `+` which is used to concatenate two lists
 
 While Dafny supports arrays which are mutable, their operations do not correspond to lists in Python. As such, lists are supported via the following:
