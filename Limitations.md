@@ -1,4 +1,3 @@
-## Limitations
 *dafny-of-python* has some notable limitations, primarily due to relying on Dafny as the sole underlying verifier.
 
 ### Translation Accuracy
