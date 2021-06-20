@@ -45,5 +45,10 @@ The following specification constructs are supported by *dafny-of-python*:
 |        invariant        |       while loop       |    condition that holds at every iteration of the loop    |
 
 ## Reserved Keywords
-- `res`: used as the name for the result parameter of every method
-
+- `res`: name for the result parameter of every method
+- `list`: type
+- `dict`: type
+- `set`: type
+- `tuple`: type
+- `Callable`: type
+- `Union`: type
