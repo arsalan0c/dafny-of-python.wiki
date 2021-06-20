@@ -14,7 +14,7 @@ The use of Dafny imposes a few restrictions on constructs that are otherwise sup
 - for loops
 - continue statements
 - non-call expressions as statements
-- tuples with a single element (the tuple is translated to the element itself)
+- tuples with a single element (the tuple in Python is translated to the element itself in Dafny)
 
 ### Indentation
 The only form of indentation currently supported is using 2 space characters.
