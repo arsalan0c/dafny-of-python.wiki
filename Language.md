@@ -46,9 +46,3 @@ The following specification constructs are supported by *dafny-of-python*:
 
 ## Reserved Keywords
 - `res`: name for the result parameter of every method
-- `list`: type
-- `dict`: type
-- `set`: type
-- `tuple`: type
-- `Callable`: type
-- `Union`: type
