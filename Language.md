@@ -5,7 +5,10 @@ The source language is composed of a subset of typed Python along with specifica
 It is based on https://docs.python.org/3/reference/grammar.html
 
 ## Python subset
-*dafny-of-python* implements support for functions, conditionals, lambda functions, while loops, ternary expressions, lists and tuples. Notably, language constructs such as classes, generator functions and comprehensions are supported by Dafny and can be included in the future.
+*dafny-of-python* implements support for functions, conditionals, lambda functions, while loops, ternary expressions, lists and tuples. Notably, the following are supported by Dafny and can be included in the future:
+- classes
+- generator functions
+- comprehensions 
 
 The use of Dafny imposes a few restrictions on constructs that are otherwise supported in Python. The following are hence not supported by dafny-of-python.
 - for loops
