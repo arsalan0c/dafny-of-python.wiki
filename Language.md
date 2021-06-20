@@ -4,7 +4,7 @@ The source language is composed of a subset of typed Python along with specifica
 
 It is based on https://docs.python.org/3/reference/grammar.html
 
-## Python subset
+## Python Subset
 *dafny-of-python* implements support for functions, conditionals, lambda functions, while loops, ternary expressions, lists and tuples. Notably, the following are supported by Dafny and can be included in the future:
 - classes
 - generator functions
