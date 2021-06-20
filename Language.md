@@ -13,7 +13,8 @@ It is based on https://docs.python.org/3/reference/grammar.html
 The use of Dafny imposes a few restrictions on constructs that are otherwise supported in Python. The following are hence not supported by dafny-of-python.
 - for loops
 - continue statements
-- non-call expressions as statements • tuples with a single element
+- non-call expressions as statements
+- tuples with a single element
 
 ### Indentation
 The only form of indentation currently supported is using 2 space characters.
