@@ -24,7 +24,7 @@ The column number can be obtained by subtracting `pos_bol` from `pos_cnum`, when
 Supporting lists has the following requirements:
 - Mutability
 - Methods, such as `append`
-- Primitive operations, such as `+` which is used to concatenate two lists
+- Primitive operations, such as `+` which is used to concatenate two lists (yet to be supported)
 
 While Dafny supports arrays which are mutable, their operations do not correspond to lists in Python. As such, lists are supported via the following:
 1. a list class specified in Dafny
