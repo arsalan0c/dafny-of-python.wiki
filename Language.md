@@ -23,6 +23,9 @@ The use of Dafny imposes a few restrictions on constructs that are otherwise sup
 ### Indentation
 The only form of indentation currently supported is using 2 space characters.
 
+### Lists
+Primitive operations, such as `+` and updates (eg. `XS[0] = 10`) are not yet supported.
+
 ## Typing Requirements
 *dafny-of-python* requires program to be well-typed as enforced by the Mypy typechecker. This includes complete type annotations to be specified for functions, in accordance with PEP 484. As Dafny is a statically typed language, this information is directly used in the translation and is crucial for emitting valid Dafny programs.
 
