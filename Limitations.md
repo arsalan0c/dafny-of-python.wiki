@@ -7,7 +7,8 @@ There is no formal validation that the semantics of the program are preserved du
 Debugging support is limited. In the case of a verification error, the user’s only option is to iteratively modify and invoke the verifier. While there is support for obtaining a counterexample through Dafny's VS Code extension, this is not available through its commandline interface. Ideally, *dafny-of-python* would also enable the user to understand the root cause of errors and provide example scenarios leading to the errors.
 
 ### Language
-The following constructs are not supported:
+As of Dafny `v3.0.0`, the following constructs are not supported:
+- for loops
 - continue statements
 - non-call expressions as statements 
 - tuples with a single element
